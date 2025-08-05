@@ -1,0 +1,4 @@
+Task: Design wireframes - Status: In Progress
+Task: Backend API for login - Status: Completed
+Task: Integrate payment system - Status: Not Started
+Task: Write unit tests - Status: In Progress

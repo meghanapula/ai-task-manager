@@ -1,0 +1,5 @@
+- [Completed] Build project outline for AI task manager
+- [In Progress] Integrate GoogleGenerativeAI embeddings
+- [Not Started] Design UI for task display like Asana
+- [Completed] Set up Chroma vector store
+- [In Progress] Add LangChain RAG logic for auto status updates
